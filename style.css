@@ -1,0 +1,19 @@
+:root { --bg: #0d0d0d; --card: #1a1a1a; --text: #ffffff; --accent: #e23636; }
+[data-theme="light"] { --bg: #ffffff; --card: #f2f2f2; --text: #111111; }
+
+body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', sans-serif; margin: 0; transition: 0.3s; }
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 15px 5%; background: #111; border-bottom: 3px solid var(--accent); position: sticky; top: 0; z-index: 1000; }
+.logo { font-size: 1.8rem; font-weight: 900; background: var(--accent); color: white; padding: 5px 15px; }
+.nav-links { display: flex; list-style: none; gap: 20px; }
+.nav-links a { text-decoration: none; color: #ccc; font-weight: bold; font-size: 0.9rem; }
+.nav-links a.active { color: var(--accent); border-bottom: 2px solid var(--accent); }
+#theme-toggle { background: var(--accent); color: white; border: none; padding: 8px 15px; border-radius: 4px; cursor: pointer; }
+
+.hero { text-align: center; padding: 80px 20px; background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?q=80'); background-size: cover; color: white; }
+.container { max-width: 900px; margin: 40px auto; padding: 0 20px; }
+
+.item { background: var(--card); margin-bottom: 15px; border-radius: 8px; display: flex; align-items: center; padding: 20px; border-left: 6px solid var(--accent); box-shadow: 0 4px 15px rgba(0,0,0,0.3); }
+.item-num { font-size: 1.5rem; font-weight: 900; color: var(--accent); min-width: 60px; text-align: center; border-right: 1px solid #444; margin-right: 20px; }
+.item-details h3 { margin: 0 0 5px 0; font-size: 1.2rem; }
+.tag { font-size: 0.6rem; background: #333; color: white; padding: 3px 8px; border-radius: 3px; text-transform: uppercase; margin-right: 10px; font-weight: bold; border: 1px solid #555; }
+.date-label { font-size: 0.85rem; color: #888; margin: 0; }
